@@ -8,7 +8,7 @@
 # .demo/decisions.jsonl under /srv/orma; that directory is created for node below, and a volume
 # mounted over /srv/orma/.demo keeps the log across containers. No key is baked in: PUBLISH_SEED,
 # DESK_SEED and ROLES_FILE, when used, come from the platform's environment.
-FROM node:24.13.0-bookworm-slim@sha256:4660b1ca8b28d6d1906fd644abe34b2ed81d15434d26d845ef0aced307cf4b6f
+FROM node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f
 
 WORKDIR /srv/orma
 ENV NODE_ENV=production
